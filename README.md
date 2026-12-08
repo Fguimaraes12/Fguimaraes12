@@ -4,7 +4,7 @@
 
 - 🎓 Sou estudante de Sistemas de Informação no 4° semestre.
 - 🚀 Conhecimentos com React, NextJs, Javascript, Typescript, Tailwind
-- 💬 Pergunte-me sobre React, Next.js e Tailwind CSS
+- 💬 Atualmente focando meus estudo em Engenharia de IA
 
 
 ---
